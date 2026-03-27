@@ -17,7 +17,8 @@ const roleSchema = new mongoose.Schema(
         }
     },
     {
-        timestamps: true
+        timestamps: true,
+        collection: "roles"
     }
 );
 
